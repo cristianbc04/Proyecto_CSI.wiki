@@ -43,20 +43,6 @@ Se prioriza:
 
 ---
 
-## 🎨 Herramientas y Tecnologías Utilizadas
-
-| Área | Tecnología |
-|-----|------------|
-| Lenguaje | Python 3.11 |
-| Framework backend | FastAPI |
-| Análisis de tráfico | Scapy |
-| Servidor ASGI | Uvicorn |
-| Interfaz web | HTML + CSS |
-| Control de dependencias | pip + venv |
-| Documentación API | Swagger (OpenAPI) |
-
----
-
 ## ✅ Criterios de Finalización de un Issue
 
 Una tarea o issue se considera finalizada únicamente cuando se cumplen **todas** las siguientes condiciones:
