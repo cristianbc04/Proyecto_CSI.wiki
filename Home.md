@@ -58,5 +58,14 @@ Se prioriza:
 ---
 
 ## 📁 Estructura del Proyecto
+Proyecto_CSI/
+├── app/
+│ ├── routers/ # Endpoints de cada operador
+│ ├── templates/ # Interfaz HTML
+│ ├── static/ # Recursos estáticos
+│ ├── main.py # Entrada de la API
+│ └── init.py
+└── README.md
+
 
 
