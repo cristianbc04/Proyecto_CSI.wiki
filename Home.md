@@ -70,35 +70,6 @@ Una tarea o issue se considera finalizada únicamente cuando se cumplen **todas*
 
 ---
 
-## 📆 Hitos del Proyecto
-
-| Hito | Descripción | Fecha |
-|-----|------------|-------|
-| Hito 0 | Entrega del Plan de Proyecto y definición de la arquitectura base | Por definir |
-| Hito 1 | Implementación de operadores principales (DoS, DDoS, Port Scan) | Por definir |
-| Hito 2 | Integración de interfaz HTML y validación de endpoints | Por definir |
-| Hito N | Ampliación con nuevos operadores y mejoras internas | A definir |
-| Hito Final | Proyecto completo, documentado y funcional | Por definir |
-
----
-
-## 🎯 Objetivos del Sistema
-
-### 🔹 Sistema de Análisis y Simulación de Tráfico
-
-#### Operadores (funcionalidades principales)
-- Simulación y análisis de tráfico de red mediante archivos PCAP.
-- Ejecución controlada de operadores de red con fines educativos.
-- Generación de nuevos PCAP a partir de capturas existentes.
-- Visualización y validación de resultados desde interfaz web.
-
-#### Gestión y análisis
-- Análisis de tráfico capturado.
-- Identificación de IPs, puertos y patrones de comunicación.
-- Modularidad para añadir nuevos operadores sin afectar al sistema base.
-
----
-
 ## ⚙️ Stack Tecnológico
 
 | Componente | Tecnología |
@@ -118,7 +89,7 @@ Una tarea o issue se considera finalizada únicamente cuando se cumplen **todas*
 ## 📅 Resumen del Flujo de Trabajo
 
 - **Planificación**: Definición del operador o funcionalidad a implementar.
-- **Desarrollo**: Implementación del router y la lógica asociada.
+- **Desarrollo**: Implementación de la vista del operador/funcionalidad.
 - **Testing**: Pruebas manuales desde interfaz web y API.
 - **Integración**: Incorporación del código al proyecto principal.
 - **Validación**: Verificación del funcionamiento global.
